@@ -17,7 +17,7 @@ I am a final-year student at the **University of Economics in Poznań**, graduat
 ---
 
 ### 🛠 Tech Stack & Tools
-* **Languages:** Python (Pandas), SQL, Java.
+* **Languages:** Python, SQL, Java
   
 ---
 
