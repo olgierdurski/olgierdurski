@@ -17,7 +17,7 @@ I am a recent graduate from the **University of Economics in Poznań**. My acade
 ---
 
 ### 🛠 Tech Stack & Tools
-* **Languages:** Python, SQL, Java
+* **Languages:** Python, SQL
   
 ---
 
