@@ -2,7 +2,7 @@
 
 **Computer Science & Econometrics Student**
 
-I am a final-year student at the **University of Economics in Poznań**, graduating in July 2026. My academic and professional focus lies at the intersection of probability, statistical inference, and modern financial modelling.
+I am a recent graduate from the **University of Economics in Poznań**. My academic and professional focus lies at the intersection of probability, statistical inference, and modern financial modelling.
 
 ---
 
